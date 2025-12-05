@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='form.css') }}">
+</head>
+<body>
+    <div class="container">
+        <form action="/submit" method="POST">
+            <h1>Contact Us Form</h1>
+
+            <input type="text" name="firstName" placeholder="First Name" required>
+            <input type="text" name="lastName" placeholder="Last Name" required>
+            <input type="email" name="email" placeholder="E-mail" required>
+            <input type="text" name="mobile" placeholder="Mobile" required>
+
+            <h4>Type Your Message Here....</h4>
+            <textarea name="message" required></textarea>
+
+            <input type="submit" value="Send" id="button">
+        </form>
+    </div>
+</body>
+</html>
